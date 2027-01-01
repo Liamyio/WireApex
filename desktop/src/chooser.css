@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #fffdfa;
+  color: #3d3029;
+  font:
+    14px/1.5 system-ui,
+    'Microsoft YaHei',
+    sans-serif;
+  user-select: none;
+}
+h1 {
+  margin: 0;
+  font-size: 16px;
+}
+p {
+  margin: 0;
+  color: #75655b;
+}
+#list {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+#list button {
+  text-align: left;
+  display: block;
+  width: 100%;
+  flex-shrink: 0;
+}
+#list small {
+  display: block;
+  color: #75655b;
+}
+button {
+  font: inherit;
+  color: inherit;
+  padding: 8px 14px;
+  border: 1px solid #e4dace;
+  border-radius: 10px;
+  background: #fff;
+}
+button:focus-visible {
+  outline: 2px solid #b4553a;
+  outline-offset: -2px;
+}
+[aria-selected='true'] {
+  background: #fbe9dc !important;
+  border-color: #b4553a;
+}
+footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.main {
+  background: #a9492f;
+  border-color: #a9492f;
+  color: #fff;
+}
+.main:disabled {
+  opacity: 0.45;
+}

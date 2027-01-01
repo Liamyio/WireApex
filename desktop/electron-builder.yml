@@ -1,0 +1,37 @@
+appId: app.wireapex.desktop
+productName: WireApex
+copyright: ''
+directories:
+  output: release
+  buildResources: build
+files:
+  - src/**/*
+  - web/**/*
+  - package.json
+electronLanguages: [zh_CN, zh-CN, en, en-US]
+mac:
+  category: public.app-category.developer-tools
+  icon: build/icon-mac.png
+  # Signed for this computer only ("ad hoc"). Apple silicon refuses to start anything without it.
+  identity: '-'
+  hardenedRuntime: false
+  target: [dmg]
+  extendInfo:
+    # Chromium also looks for Bluetooth serial devices when it lists the ports.
+    NSBluetoothAlwaysUsageDescription: 用来查找蓝牙串口。不用蓝牙串口可以不允许，USB 串口不受影响。
+    NSBluetoothPeripheralUsageDescription: 用来查找蓝牙串口。不用蓝牙串口可以不允许，USB 串口不受影响。
+    # macOS 15 asks before an app may reach devices in the local network.
+    NSLocalNetworkUsageDescription: 用来连接局域网里的 WebSocket 设备。
+dmg:
+  title: WireApex
+  artifactName: WireApex-${version}-mac-${arch}.dmg
+win:
+  icon: build/icon-win.png
+  target: [nsis]
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  shortcutName: WireApex
+  artifactName: WireApex-${version}-windows-${arch}.exe
+publish: null

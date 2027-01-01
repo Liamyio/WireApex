@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'"
+    />
+    <title>选择串口</title>
+    <link rel="stylesheet" href="chooser.css" />
+  </head>
+  <body>
+    <h1>选择要连接的串口</h1>
+    <p id="empty" hidden>没有找到 USB 串口。插上设备后会自动出现在这里。</p>
+    <div id="list" role="listbox" aria-label="串口"></div>
+    <footer>
+      <button id="cancel">取消</button>
+      <button id="ok" class="main" disabled>连接</button>
+    </footer>
+    <script src="chooser.js"></script>
+  </body>
+</html>

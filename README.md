@@ -2,6 +2,9 @@
 
 给嵌入式开发者用的串口和 WebSocket 调试工具，界面是中文。全部数据留在本机，不上传，也没有统计。
 
+- **在线体验（免安装）**：[https://liamyio.github.io/WireApex/](https://liamyio.github.io/WireApex/)（用 Chrome / Edge 可直接连本机 USB 串口或体验内置模拟设备）
+- **桌面安装包**：[GitHub Releases](https://github.com/Liamyio/WireApex/releases)
+
 ![WireApex 的终端和示波器](docs/screenshot.png)
 
 ## 能做什么

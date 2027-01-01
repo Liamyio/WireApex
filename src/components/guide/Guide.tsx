@@ -189,7 +189,7 @@ export function Guide({ mobile, go }: { mobile: boolean; go: (page: Page) => voi
             ))}
           </section>
           <p className="guide-end">
-            <img src="/icon.svg" alt="" />
+            <img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" />
             {FULL_NAME} <code>v1.0.0</code>
           </p>
         </div>

@@ -23,5 +23,9 @@ export function sources(state: MascotState, reducedMotion: boolean) {
   const exts = reducedMotion ? ['png'] : ['webp', 'png', 'gif']
   const overrides = exts.map((ext) => state + '.' + ext).filter((f) => __MASCOT_FILES__.includes(f))
   const artwork = paintings[`./art/painted/${state}.webp`]
-  return [...overrides.map((f) => '/mascot/' + f), artwork, mascotAssets[state].src].filter(Boolean)
+  return [
+    ...overrides.map((f) => `${import.meta.env.BASE_URL}mascot/${f}`),
+    artwork,
+    mascotAssets[state].src,
+  ].filter(Boolean)
 }

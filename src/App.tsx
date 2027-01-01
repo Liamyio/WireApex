@@ -211,7 +211,7 @@ export function App() {
     <div className="workspace">
       <header className="topbar">
         <h1 className="brand">
-          <img src="/icon.svg" alt="" />
+          <img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" />
           <span>
             Wire<span>Apex</span>
           </span>
